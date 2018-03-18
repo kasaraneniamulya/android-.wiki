@@ -3,7 +3,7 @@
 Step1:
 Created textarea for email, password and a button for login using linear layout in content_main.xml
 https://github.com/kasaraneniamulya/android-/blob/master/source/app/src/main/res/layout/content_main.xml
-
+![](https://github.com/kasaraneniamulya/android-/blob/master/documentation/Screenshot%20(56).png)
 
 Step2:
 Wrote some code for on click in content-main.xml 
