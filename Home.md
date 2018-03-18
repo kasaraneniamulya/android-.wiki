@@ -15,6 +15,7 @@ https://github.com/kasaraneniamulya/android-/blob/master/source/app/src/main/jav
 ![](https://github.com/kasaraneniamulya/android-/blob/master/documentation/Screenshot%20(53).png)
 Step4:
 Wrote some code to display hello world after redirecting the page
+![](https://github.com/kasaraneniamulya/android-/blob/master/documentation/Screenshot%20(55).png)
 
 
 
