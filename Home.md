@@ -12,5 +12,8 @@ Wrote some code for on click in content-main.xml
 Step3:
 Wrote some code for redirecting the page in MainActivity.java
 
+https://github.com/kasaraneniamulya/android-/blob/master/source/app/src/main/java/com/example/amulya/icp1/MainActivity.java
+
+
 
 
